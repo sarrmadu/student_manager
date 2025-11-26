@@ -8,7 +8,7 @@ Application web de gestion des étudiants et filières développée avec Laravel
 ### Gestion des Filieres
 - Voir la liste de toutes les filieres
 - Creer de nouvelles filieres
-- Supprimer une filiere (seulement si vide)
+- Supprimer une filiere (seulement si etudiant est absent)
 - Comptage automatique du nombre d'etudiants par filiere
 
 ### Gestion des Etudiants
